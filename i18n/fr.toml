@@ -68,7 +68,7 @@ other = 'depuis fin 2022'
 other = 'Données de charge agrégées de <span id="telemetry--totalClients"></span> sponsors participants.'
 
 [theme_switch]
-other = 'Vous pouvez choisir entre le <a href="#" data-theme="light">mode clair</a> et le <a href="#" data-theme="dark">mode sombre.</a>'
+other = 'Vous pouvez choisir entre le <button type="button" data-theme="light">mode clair</button> et le <button type="button" data-theme="dark">mode sombre.</button>'
 
 [language]
 other = "Langue"
