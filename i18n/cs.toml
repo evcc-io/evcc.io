@@ -72,3 +72,10 @@ other = 'Můžete si vybrat mezi <button type="button" data-theme="light">světl
 
 [language]
 other = "Jazyk"
+
+
+[community_prev]
+other = 'Předchozí příspěvky'
+
+[community_next]
+other = 'Další příspěvky'
