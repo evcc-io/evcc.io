@@ -1,6 +1,6 @@
 # Imprint
 
-## Information pursuant to § 5 TMG
+## Information pursuant to § 5 Digitale-Dienste-Gesetz (DDG), the German Digital Services Act
 
 evcc open source GbR\
 Neuenkirchener Str. 23a\
@@ -21,7 +21,7 @@ DE465674234
 
 ### Liability for Content
 
-As a service provider, we are responsible for our own content on these pages in accordance with § 7 para. 1 TMG (German Telemedia Act) under general laws. However, according to §§ 8 to 10 TMG, we as a service provider are not obliged to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
+As a service provider, we are responsible for our own content on these pages under general laws. However, we are not obliged to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
 
 Obligations to remove or block the use of information under general laws remain unaffected. However, liability in this regard is only possible from the time of knowledge of a specific infringement. Upon becoming aware of corresponding legal violations, we will remove this content immediately.
 
