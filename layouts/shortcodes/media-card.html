@@ -5,7 +5,7 @@
 <div class="media-card">
   <a href="{{ $src }}" download class="media-card__preview{{ with $bg }} media-card__preview--{{ . }}{{ end }}">
     {{ if or (eq $format "SVG") (eq $format "PNG") (eq $format "WEBP") }}
-      <img src="{{ $src }}" alt="{{ or $name $src }}">
+      <img src="{{ $src }}" alt="{{ $name }}">
     {{ else }}
       <span class="media-card__file-icon">{{ $format }}</span>
     {{ end }}

@@ -5,7 +5,6 @@
   "main": "index.js",
   "scripts": {
     "test": "vitest",
-    "lint:html": "html-validate \"public/**/*.html\"",
     "sponsorkit": "npm run sponsorkit:evcc-io && npm run sponsorkit:andig",
     "sponsorkit:evcc-io": "env GITHUB_LOGIN=evcc-io GITHUB_TYPE=organization npx sponsorkit",
     "sponsorkit:andig": "env GITHUB_LOGIN=andig GITHUB_TYPE=user npx sponsorkit"
@@ -25,7 +24,6 @@
     "sponsorkit": "^19.0.0"
   },
   "devDependencies": {
-    "html-validate": "^11.28.0",
     "prettier": "^3.6.2",
     "vitest": "^5.1.0"
   }

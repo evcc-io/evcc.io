@@ -26,10 +26,8 @@
         <a
           href="https://github.com/evcc-io/evcc"
           class="header__navigation__item"
-          aria-label="{{ i18n "github" }}"
           title="{{ i18n "github" }}"
           target="_blank"
-          rel="noopener noreferrer"
         >
           {{ partial "icons/github.html" . }}
         </a>
@@ -39,7 +37,6 @@
         >
           <select
             class="header__navigation__lang"
-            name="language"
             aria-label="{{ i18n "language" }}"
             autocomplete="off"
             onchange="location.pathname = this.value"
@@ -52,7 +49,7 @@
               {{ end }}
               <option
                 value="{{ $target.RelPermalink }}"
-                data-lang="{{ $lang }}"
+                hreflang="{{ $lang }}"
                 data-msg="{{ .Site.Params.langMsg }}"
                 data-switch="{{ .Site.Params.langSwitch }}"
                 data-stay="{{ .Site.Params.langStay }}"

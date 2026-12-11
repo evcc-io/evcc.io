@@ -68,14 +68,7 @@ other = 'od konce roku 2022'
 other = 'Souhrnná data o nabíjení od <span id="telemetry--totalClients"></span> zapojených sponzorů.'
 
 [theme_switch]
-other = 'Můžete si vybrat mezi <button type="button" data-theme="light">světlým</button> a <button type="button" data-theme="dark">tmavým režimem.</button>'
+other = 'Můžete si vybrat mezi <a href="#" data-theme="light">světlým</a> a <a href="#" data-theme="dark">tmavým režimem.</a>'
 
 [language]
 other = "Jazyk"
-
-
-[community_prev]
-other = 'Předchozí příspěvky'
-
-[community_next]
-other = 'Další příspěvky'

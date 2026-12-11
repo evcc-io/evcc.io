@@ -68,14 +68,7 @@ other = 'sinds eind 2022'
 other = 'Geaggregeerde laadgegevens van <span id="telemetry--totalClients"></span> deelnemende sponsors.'
 
 [theme_switch]
-other = 'U kunt kiezen tussen een <button type="button" data-theme="light">lichte</button> en een <button type="button" data-theme="dark">donkere modus.</button>'
+other = 'U kunt kiezen tussen een <a href="#" data-theme="light">lichte</a> en een <a href="#" data-theme="dark">donkere modus.</a>'
 
 [language]
 other = "Taal"
-
-
-[community_prev]
-other = 'Vorige bijdragen'
-
-[community_next]
-other = 'Volgende bijdragen'
