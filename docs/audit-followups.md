@@ -1,46 +1,45 @@
-# Audit-Follow-ups (nicht in `feature/a11y-html-validity` behoben)
+# Audit follow-ups (not fixed on `feature/a11y-html-validity`)
 
-Befunde aus dem Prüfbericht vom 2026-12-11 (`pruefung-evcc.io-audit_20261211_170234_f4cb4636.html`,
-Datei nicht im Repo), die bewusst **nicht** behoben wurden — teils wegen Scope, teils weil ein Fix
-anderes kaputt machen würde.
+Findings from the 2026-12-11 review report (`pruefung-evcc.io-audit_20261211_170234_f4cb4636.html`,
+file not in the repo) that were deliberately **not** fixed — partly due to scope, partly because a fix
+would break something else.
 
-## Out of Repo (brauchen DNS / Hosting-Konfiguration)
+## Out of repo (need DNS / hosting configuration)
 
-GitHub Pages kann keine eigenen HTTP-Header setzen; folgende Befunde sind extern/läuft über die
-Domain-Voreinstellungen:
+GitHub Pages cannot set custom HTTP headers; the following findings are external / live via the domain's
+default settings:
 
-- **E-Mail**: fehlende/unklare SPF-, DKIM- und DMARC-Policies, MX-Einträge prüfen.
-- **DNS**: DNSSEC aus, mehrere (teils verwaiste) CNAMEs für subdomains evcc.io.
-- **TLS**: MTA-STS und TLS-RPT fehlen (bei Pages nur als TXT-Eintrag möglich, kein SMTP-Testbar).
-- **Security-Header**: CSP, `X-Frame-Options`, `X-Content-Type-Options: nosniff` und
-  `Referrer-Policy` — bei GitHub Pages nicht einstellbar; nötig wäre einen eigenen Server oder
-  Edge-Proxy (z. B. Cloudflare).
+- **Email**: missing/unclear SPF, DKIM and DMARC policies; check MX entries.
+- **DNS**: DNSSEC off; several (partly orphaned) CNAMEs for evcc.io subdomains.
+- **TLS**: MTA-STS and TLS-RPT missing (on Pages only possible as TXT records, no SMTP test).
+- **Security headers**: CSP, `X-Frame-Options`, `X-Content-Type-Options: nosniff` and
+  `Referrer-Policy` — not configurable on GitHub Pages; a dedicated server or edge proxy
+  (e.g. Cloudflare) would be needed.
 
-## Behoben werden können, aber mit eigenem Ticket
+## Fixable, but with their own ticket
 
-### Horizontaler Scroll auf schmalen Viewports (~320 px)
+### Horizontal scroll on narrow viewports (~320 px)
 
-Ursache lokalisiert: `.community-entry__imgs { width: 300px }` (`assets/css/main.css`) plus
-fester `scrollBy = 330` in `assets/js/main.js`. Beides ist auf das Carousel-Layout ausgelegt;
-responsives Umstellen (breite aus Container, Scroll-Distanz dynamisch) würde das Carousel-Verhalten
-beeinträchtigen und braucht eigenes Testen/Messen. Nicht Teil der Kontrast-/Validitätsrunde.
+Cause located: `.community-entry__imgs { width: 300px }` (`assets/css/main.css`) plus a fixed
+`scrollBy = 330` in `assets/js/main.js`. Both are tailored to the carousel layout;
+making them responsive (width from container, dynamic scroll distance) would affect carousel behaviour
+and needs its own testing/measuring. Not part of the contrast/validity round.
 
-### Fehlende `:focus-visible` Stile global
+### Missing global `:focus-visible` styles
 
-Es gibt aktuell keine expliziten Fokuskreise für Tastatur-Navigation (Browser-Default, aber uneinheitlich
-über dunkles/helliges Theme hinweg). Kein Befund des Audits; als eigene Barrierefreiheits-Runde
-vorgesehen.
+There are currently no explicit focus rings for keyboard navigation (browser default, but inconsistent
+across dark/light themes). Not an audit finding; planned as a separate accessibility round.
 
-## Bewusstdeferred (Token-Housekeeping)
+## Deliberately deferred (token housekeeping)
 
-- **Spacing-Tokens**: px/rem/em sind gemischt — ohne Token-Layer droht Layoutdrift; Separater Umbau.
-- **Nah-verwandte Farben** `#0fdd42` / `#0fde41` (Header-SVG bzw. andere Vorkommen): nicht zusammengeführt,
-  weil ein Merge sichtbare Mini-Differenzen erzeugen könnte — erst mit Design-Freigabe.
+- **Spacing tokens**: px/rem/em mixed — without a token layer there is layout-drift risk; separate rebuild.
+- **Near-duplicate colors** `#0fdd42` / `#0fde41` (header SVG and other occurrences): not merged, because
+  a merge could produce visible minor differences — needs design sign-off first.
 
-## Nur beobachten
+## Observe only
 
-- **itemprop-Metas** aus dem Prüfbericht: im Repo keine Quelle gefunden — stammen vermutlich aus einem
-  älteren Build (CMS). Nicht hinterherjagen; nach Deploy neu audited werden.
-- **Sprach-Mismatch-Dialog**: hat kein `role="dialog"`/`aria-live` und keinen Fokus-Trapping. Kleiner Bug
-  außerhalb des auditierten Befundkatalogs; als A11y-Follow-up markiert (Datei:
+- **itemprop metas** from the review report: no source found in the repo — likely from an older build
+  (CMS). Don't chase them; re-audit after deploy.
+- **Language mismatch dialog**: has no `role="dialog"`/`aria-live` and no focus trapping. Small bug
+  outside the audited finding catalog; marked as an a11y follow-up (file:
   `assets/js/languageMismatch.js`).

@@ -1,88 +1,88 @@
-# TODO — Audit-Follow-ups zum Prüfbericht vom 2026-12-11
+# TODO — Audit follow-ups from the 2026-12-11 review report
 
-Quelle: `pruefung-evcc.io-audit_20261211_170234_f4cb4636.html` (nicht im Repo).
-Der Bericht listet **127 Befund-Vorkommen in 43 Gruppen** (kritisch 60 / hoch 6 / mittel 34 /
-niedrig 27) plus **44 Prüfhinweise**. Status-Zuordnung:
+Source: `pruefung-evcc.io-audit_20261211_170234_f4cb4636.html` (not in the repo).
+The report lists **127 findings across 43 groups** (critical 60 / high 6 / medium 34 / low 27)
+plus **44 review hints**. Status mapping:
 
-- ✅ = behoben auf `feature/a11y-html-validity` — wirkt erst nach Merge + Deploy.
-- 🔧 = muss der Inhaber selbst machen (DNS, E-Mail, Hosting, juristisch).
-- 📐 = Repo-Arbeit, die bewusst ein eigenes Ticket braucht (Scope-Entscheidung fällt im Audit-Follow-up-Dokument).
-- ✍️ = redaktionelle Entscheidung des Inhabers.
-- 👁️ = manuelles Test/Prüf-QA — kann nicht automatisiert werden.
+- ✅ = fixed on `feature/a11y-html-validity` — takes effect only after merge + deploy.
+- 🔧 = owner action required (DNS, email, hosting, legal) — not solvable from the repo.
+- 📐 = repo work that deliberately needs its own ticket (scope decided in the audit follow-up doc).
+- ✍️ = editorial decision of the site owner.
+- 👁️ = manual testing/QA — cannot be automated.
 
-Detail-Begründungen der bewusst Deferten: [`docs/audit-followups.md`](docs/audit-followups.md).
+Detailed rationale for what was deliberately deferred: [`docs/audit-followups.md`](docs/audit-followups.md).
 
-## ✅ Behoben auf dem Feature-Branch (Deploy ausstehend)
+## ✅ Fixed on the feature branch (deploy pending)
 
-| Audit-Thema | Fix | Commit |
+| Audit theme | Fix | Commit |
 |---|---|---|
-| Kontrast „Sonnenanteil", Ladeleistungen, telemetry-Werte (2,18:1) | `--evcc-dark-yellow` #bbb400 → #757100 | `3727b8a` |
-| Kontrast Fineprint/Telemetry-Subtext (3,01:1) | `--evcc-gray` #93949e → #6b6c76 | `3727b8a` |
-| Kontrast Sprach-Dialog „No thanks"/„Switch to English" (3,30:1) | Dialog-Akzent #16a34a → #15803d (≈4,7:1) + `data-lang`-Rekey in JS | `b7dc4d5` |
-| Theme-Switch als unbedienstete `<a href="#">` Links (WCAG 2.4.4/4.1.2) | `<button type="button">` ×7 Locales, CSS-Reset | `3727b8a`, `4100876` |
-| „Link ohne Ziel" ×2 | weggefallen durch Button-Umstellung | `4100876` |
-| Icon-Links ohne zugänglichen Namen (GitHub, Community-Caret) | `aria-label` + i18n-Keys ×7 | `9a45cc2`, `491049b` |
-| Screenshots/Media-Cards: leerer Alt, Anchor ohne Name (WCAG h30/1.1.1) | Alt-Fallbacks in `screenshot-entry.html` und `media-card.html` | `9a45cc2`, `491049b` |
-| Regions-Namen für `<aside>` (Infobox, Live-Telemetry, Community-Pagination) | `aria-labelledby` / `aria-label` | `491049b` |
-| Validität: doppeltes charset-Meta, X-UA-Compatible, option+hreflang, object+loading, kaputte End-Tags (team), h2→h4-Sprung (step), ungültiger script-type | alle gefixt | `b7dc4d5`, `491049b` |
-| Formular-Element ohne name: `<select>` Sprache | `name="language"` ergänzt | *(dieser Commit)* |
-| `rel=noopener` fehlend bei externen Zielen | button-cta/youtube/Header | `7fcd3ed` |
-| security.txt fehlt | `static/.well-known/security.txt` | `7fcd3ed` |
-| Impressum zitiert TMG (außer Kraft seit 2024-05-14) | § 5 DDG; §§ 7–10-Verweise entfernt | `7f50bdc` |
-| itemprop-Metas ×3 | im Repo keine Quelle — alter Build; nach Deploy neu prüfen | nur beobachten |
-| „Farbreferenz blue" | kein Treffer mehr in CSS/JS — vermutlich Altbau | nur beobachten |
+| Contrast "Sonnenanteil", charging power, telemetry values (2.18:1) | `--evcc-dark-yellow` #bbb400 → #757100 | `3727b8a` |
+| Contrast fineprint/telemetry subtext (3.01:1) | `--evcc-gray` #93949e → #6b6c76 | `3727b8a` |
+| Contrast language dialog "No thanks"/"Switch to English" (3.30:1) | Dialog accent #16a34a → #15803d (≈4.7:1) + `data-lang` rekey in JS | `b7dc4d5` |
+| Theme switch as non-functional `<a href="#">` links (WCAG 2.4.4/4.1.2) | `<button type="button">` ×7 locales, CSS reset | `3727b8a`, `4100876` |
+| "Link without destination" ×2 | gone via button conversion | `4100876` |
+| Icon links without accessible names (GitHub, community caret) | `aria-label` + i18n keys ×7 | `9a45cc2`, `491049b` |
+| Screenshots/media cards: empty alt, anchor without name (WCAG h30/1.1.1) | Alt fallbacks in `screenshot-entry.html` and `media-card.html` | `9a45cc2`, `491049b` |
+| Region names for `<aside>` (info box, live telemetry, community pagination) | `aria-labelledby` / `aria-label` | `491049b` |
+| Validity: duplicate charset meta, X-UA-Compatible, option+hreflang, object+loading, broken end tags (team), h2→h4 jump (step), invalid script type | all fixed | `b7dc4d5`, `491049b` |
+| Form element without name: language `<select>` | added `name="language"` | `8e90fc6` |
+| Missing `rel=noopener` on external targets | button-cta/youtube/header | `7fcd3ed` |
+| security.txt missing | `static/.well-known/security.txt` | `7fcd3ed` |
+| Impressum cited TMG (repealed 2024-05-14) | § 5 DDG; §§ 7–10 references removed | `7f50bdc` |
+| itemprop metas ×3 | no source in the repo — old build; recheck after deploy | observe only |
+| "blue" color reference | no more hits in CSS/JS — likely legacy | observe only |
 
-## 🔧 Inhaber-Aktionen (DNS / E-Mail / Hosting / Recht) — repo-seitig nicht lösbare
+## 🔧 Owner actions (DNS / email / hosting / legal) — not solvable from the repo
 
-### E-Mail-DNS
-- [ ] **SPF** fehlt → TXT-Record für Absender-Domain setzen.
-- [ ] **DMARC** fehlt → DMARC-Policy publizieren (empfohlen: `p=quarantine`, später `reject`).
-- [ ] **DKIM**-Schlüssel unter Standard-Selektoren nicht gefunden → E-Mail-Anbieter einrichten; Selector prüfen (`default._domainkey` etc.).
-- [ ] **MTA-STS** fehlt → TXT `_mta-sts.evcc.io` (bei GitHub Pages nur als TXT, kein SMTP-Testbar).
-- [ ] **TLS-RPT** fehlt → TLS-RPT-TXT-Record setzen.
-- [ ] **MX bei US-Cloud-Anbieter** → Migration abwägen (DSGVO-Prioritätsentscheidung) oder dokumentiert akzeptieren.
+### Email DNS
+- [ ] **SPF** missing → set a TXT record for the sending domain.
+- [ ] **DMARC** missing → publish a DMARC policy (recommended: `p=quarantine`, later `reject`).
+- [ ] **DKIM** key not found under standard selectors → set up with the email provider; check the selector (`default._domainkey` etc.).
+- [ ] **MTA-STS** missing → TXT `_mta-sts.evcc.io` (on GitHub Pages only as a TXT record, no SMTP test possible).
+- [ ] **TLS-RPT** missing → set a TLS-RPT TXT record.
+- [ ] **MX at a US cloud provider** → weigh migration (DSGVO/GDPR decision) or accept it with documentation.
 
-### Domain-DNS
-- [ ] **DNSSEC** inaktiv (kein DS-Record) → beim Registrar mit Key-Signing aktivieren; Umbrella-Verzögerung einplanen.
-- [ ] **Verwaiste CNAMEs ×2** auf Subdomains → löschen oder auf gültige Ziele zeigen.
-- [ ] **CAA** fehlt (optional, Hardening) → CAA-Record für erlaubte CA setzen.
-- [ ] **RDAP nicht erreichbar** → Registrar/Support fragen; evtl. RDAP-Endpoint im Registrar-Profil korrigieren.
+### Domain DNS
+- [ ] **DNSSEC inactive** (no DS record) → enable key signing at the registrar; allow for Umbrella propagation delay.
+- [ ] **Orphaned CNAMEs ×2** on subdomains → delete or point to valid targets.
+- [ ] **CAA missing** (optional, hardening) → set a CAA record for allowed CAs.
+- [ ] **RDAP unreachable** → ask the registrar/support; possibly fix the RDAP endpoint in the registrar profile.
 
 ### Hosting / HTTP
-- [ ] **Security-Header fehlen**: CSP, Clickjacking-Schutz (`X-Frame-Options`/CSP `frame-ancestors`), `nosniff`, `Referrer-Policy`, `Permissions-Policy` → GitHub Pages kann keine Header; nötig: eigener Server oder Edge-Proxy (z. B. Cloudflare) vor die Domain.
-- [ ] **CORS-Wildcard** auf einer API-Schnittstelle (`*`) → prüfen, ob Absicht (öffentlich lesbar) oder einschränken — serverseitig, nicht im Repo.
-- [ ] **Cache wird nicht wiederverwendet** (Ressource bei Wiederholungsaufruf voll übertragen) → abhängig von `Cache-Control`/`ETag` des Hosts; mit Edge-Proxy steuerbar.
+- [ ] **Security headers missing**: CSP, clickjacking protection (`X-Frame-Options`/CSP `frame-ancestors`), `nosniff`, `Referrer-Policy`, `Permissions-Policy` → GitHub Pages cannot set headers; requires a dedicated server or edge proxy (e.g. Cloudflare) in front of the domain.
+- [ ] **CORS wildcard** on one API endpoint (`*`) → check whether intentional (publicly readable) or restrict — server-side, not in the repo.
+- [ ] **Cache not reused** (resource fully transferred on repeat requests) → depends on `Cache-Control`/`ETag` of the host; controllable with an edge proxy.
 
-### Rechtlich
-- [ ] Impressums-Inhalt geprüft und TMG-frei, aber **Pflichtangaben-Vollständigkeit** (z. B. Telefonpflicht für diese GbR, Registerangaben) juristisch bestätigen lassen.
-- [ ] Vorsicht: der e-recht24-Impressum-Generator liefert weiterhin TMG-Texte → bei einem erneuten Generieren die DDG-Fassung **nicht** blind überschreiben.
+### Legal
+- [ ] Impressum content checked and TMG-free, but have the **completeness of mandatory disclosures** (e.g. phone obligation for this GbR, register entries) legally confirmed.
+- [ ] Caution: the e-recht24 impressum generator still emits TMG text → when regenerating, do **not** blindly overwrite the DDG version.
 
-## 📐 Repo-Arbeit mit eigenem Ticket (im Audit-Follow-up-Dokument begründet)
+## 📐 Repo work with its own ticket (rationale in the audit follow-up doc)
 
-- [ ] **Horizontaler Scroll bei ~320 px** (Dokumentbreite 331 px): Ursache `.community-entry__imgs {width:300px}` + festes `scrollBy=330` (`main.css`/`main.js`); responsives Umstellen würde das Carousel beeinträchtigen → eigenes Testen/Messen.
-- [ ] **Fehlende globale `:focus-visible`-Stile**: keine expliziten Fokuskreise für Tastatur-Navigation, uneinheitlich über Light/Dark; eigener A11y-Sprint.
-- [ ] **Sprach-Mismatch-Dialog** hat kein `role="dialog"`, kein `aria-live`, keinen Fokus-Trapping (`assets/js/languageMismatch.js`) — außerhalb des Befundkatalogs gefunden.
-- [ ] **Skip-Link fehlt** (WCAG 2.4.1 Bypass Blocks): im Audit als Hinweis markiert, aber AA-kriterienrelevant → Entscheidung + Umsetzung in `baseof.html`/CSS vorsehen.
-- [ ] **Spacing-Tokens**: px/rem/em gemischt; ohne Token-Layer Layoutdrift-Risiko.
-- [ ] **Nah-verwandte Farben** #0fdd42/#0fde41: nicht zusammengeführt (Design-Freigabe nötig).
+- [ ] **Horizontal scroll at ~320 px** (document width 331 px): cause `.community-entry__imgs {width:300px}` + fixed `scrollBy=330` (`main.css`/`main.js`); a responsive fix would break the carousel → needs its own testing/measuring.
+- [ ] **Missing global `:focus-visible` styles**: no explicit focus rings for keyboard navigation, inconsistent across light/dark; own a11y sprint.
+- [ ] **Language mismatch dialog** has no `role="dialog"`, no `aria-live`, no focus trapping (`assets/js/languageMismatch.js`) — found outside the finding catalog.
+- [ ] **Skip link missing** (WCAG 2.4.1 Bypass Blocks): flagged as a hint in the audit, but relevant to AA criteria → decide + implement in `baseof.html`/CSS.
+- [ ] **Spacing tokens**: px/rem/em mixed; without a token layer there is layout-drift risk.
+- [ ] **Near-duplicate colors** #0fdd42/#0fde41: not consolidated (needs design sign-off).
 
-## ✍️ Redaktionelle Entscheidungen des Inhabers
+## ✍️ Editorial decisions of the site owner
 
-- [ ] Generische Linktexte auf Feature-Cards (`content/_index.*.md`): „Open Source", „§14a-ready", „Demo-Instanz ansehen" — ikonengestützt verständlich, aber WCAG 2.4.4 kritisch; umformulieren oder als vertretbar dokumentieren.
-- [ ] Lange Seitentitel: de-Home 64 Zeichen, it-Home 71 (Lint-Regel `long-title` ist bewusst deaktiviert).
-- [ ] Meta-Beschreibung 176 Zeichen auf einer Seite kürzen (SEO-Hinweis).
+- [ ] Generic link texts on feature cards (`content/_index.*.md`): "Open Source", "§14a-ready", "Demo instance" — icon-supported but WCAG 2.4.4 critical; reword or document as acceptable.
+- [ ] Long page titles: de-Home 64 characters, it-Home 71 (lint rule `long-title` deliberately disabled).
+- [ ] Meta description of 176 characters on one page — shorten (SEO hint).
 
-## 👁️ Manuelles QA (menschlicher Test, nicht automatisierbar)
+## 👁️ Manual QA (human testing, not automatable)
 
-- [ ] Kompletter Tastatur-Durchlauf mit Fokus-Reihenfolge (Audit brach nach 40 fokussierten Elementen ab).
-- [ ] Textskalierung bis 200 % inkl. komplexem Layout bei kleinen Breakpoints.
-- [ ] CSS-Animationen auf Blitzeffekte / `prefers-reduced-motion`-Verhalten.
-- [ ] Automatische Aktualisierung: `/slack`-Redirects via meta-refresh sind Absicht — Screenreader-/Nutzer-Verhalten prüfen.
-- [ ] Sprach-Select mit Auto-Wechsel per `onchange`: Tastaturbedienung und unexpected-Navigation testen.
-- [ ] 3 Textstellen über Hintergrundbild/Verlauf waren nicht automatisch bewertbar (Kontrast) → manuell prüfen.
-- [ ] Navigationskonsistenz der 83 Links / wiederkehrender Formulare (Audit-Hinweis 3.2.3).
+- [ ] Full keyboard run with focus order (audit aborted after 40 focused elements).
+- [ ] Text scaling up to 200 % including complex layout at small breakpoints.
+- [ ] CSS animations on flash effects / `prefers-reduced-motion` behaviour.
+- [ ] Automatic updates: `/slack` redirects via meta-refresh are intentional — check screen reader/user behaviour.
+- [ ] Language select with auto-switch via `onchange`: test keyboard operation and unexpected navigation.
+- [ ] 3 text spots over background image/gradient were not automatically assessable (contrast) → check manually.
+- [ ] Navigation consistency of the 83 links / recurring forms (audit hint 3.2.3).
 
-## 🔁 Nach dem Deploy
+## 🔁 After deploy
 
-- [ ] Audit erneut gegen die live-Site laufen und gegen diesen Bericht vergleichen — alle ✅-Punkte müssen im Live-Build sichtbar sein.
-- [ ] itemprop/Altbau-Befunde verschwinden erst mit dem neuen Deploy.
+- [ ] Re-run the audit against the live site and compare with this report — all ✅ items must be visible in the live build.
+- [ ] itemprop/legacy findings only disappear with the new deploy.
