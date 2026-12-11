@@ -5,8 +5,8 @@
   --text-color: #1c2445;
   --text-font-size: 24px;
   --small-text-font-size: 19px;
-  --accent-color: #0ba631;
-  --accent-hover-color: #076f20;
+  --accent-color: var(--evcc-darker-green);
+  --accent-hover-color: var(--evcc-darkest-green);
   --light-background: #f1f1f4;
   --infobox-background: #0fdd42;
   --infobox-color: #1c2445;
@@ -24,8 +24,8 @@
   --evcc-darker-green: #0ba631;
   --evcc-darkest-green: #076f20;
   --evcc-yellow: #faf000;
-  --evcc-dark-yellow: #bbb400;
-  --evcc-gray: #93949e;
+  --evcc-dark-yellow: #757100; /* WCAG: >=4.5:1 auf weissem Hintergrund */
+  --evcc-gray: #6b6c76; /* WCAG: >=4.5:1 auf weissem/hellgrauem Hintergrund */
 
   --evcc-accent1: var(--evcc-dark-yellow);
   --evcc-accent2: var(--evcc-darker-green);
@@ -51,7 +51,7 @@
   --evcc-accent2: var(--evcc-dark-green);
   --evcc-accent3: var(--evcc-darker-green);
 
-  --button-background: var(-accent-color);
+  --button-background: var(--accent-color);
   --button-background-hover: var(--accent-color);
   --button-color: var(--page-background);
 }
@@ -773,6 +773,17 @@ footer svg {
 
 :root:not(.dark) [data-theme="light"] {
   text-decoration: underline;
+}
+
+/* theme-switch buttons sollen wie Links aussehen (früher waren sie <a href="#">) */
+button[data-theme] {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: var(--accent-color);
+  cursor: pointer;
 }
 
 .split {
