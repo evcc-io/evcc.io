@@ -1,6 +1,6 @@
 {{- $title := .Get "title" -}}
-<aside class="infobox">
-  <h2>{{$title}}</h2>
+<aside class="infobox" aria-labelledby="infobox-heading">
+  <h2 id="infobox-heading">{{$title}}</h2>
   <div class="infobox_inner">
     {{ .Inner }}
   </div>

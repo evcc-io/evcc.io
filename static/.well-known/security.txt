@@ -1,0 +1,5 @@
+# RFC 9116 security policy for evcc.io
+Contact: mailto:info@evcc.io
+Expires: 2027-12-11T00:00:00Z
+Preferred-Languages: de, en
+Canonical: https://evcc.io/.well-known/security.txt

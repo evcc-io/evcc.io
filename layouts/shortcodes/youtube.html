@@ -3,7 +3,7 @@
 {{- $title := .Get "title" -}}
 {{- $width := .Get "width" -}}
 {{- $height := .Get "height" -}}
-<a href="{{$link}}" target="_blank" class="youtube">
+<a href="{{$link}}" target="_blank" rel="noopener noreferrer" class="youtube">
   <img src="{{$thumb}}" alt="{{$title}}" loading="lazy" class="youtube__thumb" width="{{$width}}"
     height="{{$height}}" />
   <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" class="youtube__play">
