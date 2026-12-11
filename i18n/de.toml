@@ -72,3 +72,10 @@ other = 'Du kannst zwischen <button type="button" data-theme="light">Light-</but
 
 [language]
 other = "Sprache"
+
+
+[community_prev]
+other = 'Vorherige Beiträge'
+
+[community_next]
+other = 'Nächste Beiträge'

@@ -72,3 +72,10 @@ other = 'Puoi scegliere tra la <button type="button" data-theme="light">modalit√
 
 [language]
 other = "Lingua"
+
+
+[community_prev]
+other = 'Post precedenti'
+
+[community_next]
+other = 'Post successivi'
