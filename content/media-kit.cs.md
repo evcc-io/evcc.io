@@ -62,16 +62,16 @@ Značka evcc používá pro logo a nadpisy písmo [**Montserrat**](https://gith
 ## Snímky obrazovky
 
 {{< media-cards >}}
-{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" alt="Snímek obrazovky evcc na iPadu: solární podíl a celková statistika" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" alt="Snímek obrazovky evcc na iPadu: tok energie a aktuální nabíjení" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" alt="Snímek obrazovky evcc na iPadu: nabíjecí relace se solárním podílem a energií podle vozidla" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" alt="Snímek obrazovky evcc na iPadu: podrobnosti nabíjecí relace" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" alt="Snímek obrazovky evcc na iPhonu: tok energie a aktuální nabíjení" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" alt="Snímek obrazovky evcc na iPhonu: dialogové okno plánu nabíjení s dynamickými cenami elektřiny" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" alt="Snímek obrazovky evcc na iPhonu: pravidla nabíjení podle domácí baterie" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" alt="Snímek obrazovky evcc na iPhonu: předpověď solární výroby a ceny ze sítě" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" alt="Snímek obrazovky evcc na iPhonu: roční přehled s náklady na nabíjení" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" alt="Snímek obrazovky evcc na iPhonu: přehled nabité energie se solárním podílem, cenou energie a emisemi CO₂" format="WEBP" >}}
 {{< /media-cards >}}
 
 K dispozici jsou také snímky obrazovky v tmavém režimu. Najdete je [zde](https://github.com/evcc-io/evcc.io/tree/main/static/media-kit/screenshots).

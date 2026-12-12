@@ -171,7 +171,7 @@ Kontaktujte nás
 
 {{< live-telemetry >}}
 
-Na našem [blogu](https://docs.evcc.io/cs/blog/) pravidelně představujeme instalace evcc z komunity. Poznejte [lidi](#community-person) a [techniku](#community-tech) za těmito instalacemi.
+Na našem [blogu](https://docs.evcc.io/cs/blog/) pravidelně představujeme instalace evcc z komunity. Poznejte {{< community-switch view="person" >}}lidi{{< /community-switch >}} a {{< community-switch view="tech" >}}techniku{{< /community-switch >}} za těmito instalacemi.
 
 {{< community >}}
 {{< community-entry img="joerg" name="Technický blogger Jörg" link="https://docs.evcc.io/cs/blog/2026/10/29/joerg-meintechblog">}}

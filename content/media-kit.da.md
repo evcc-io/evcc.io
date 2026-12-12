@@ -62,16 +62,16 @@ evcc's visuelle identitet bruger [**Montserrat**](https://github.com/JulietaUla/
 ## Skærmbilleder
 
 {{< media-cards >}}
-{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" alt="evcc iPad-skærmbillede: solandel og samlet statistik" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" alt="evcc iPad-skærmbillede: energiflow og aktuel opladning" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" alt="evcc iPad-skærmbillede: opladningssessioner med solandel og energi pr. køretøj" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" alt="evcc iPad-skærmbillede: detaljer om en opladningssession" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" alt="evcc iPhone-skærmbillede: energiflow og aktuel opladning" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" alt="evcc iPhone-skærmbillede: dialogboks for ladeplan med dynamiske elpriser" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" alt="evcc iPhone-skærmbillede: opladningsregler afhængigt af hjemmebatteriet" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" alt="evcc iPhone-skærmbillede: prognose for solproduktion og elpris" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" alt="evcc iPhone-skærmbillede: årsoversigt med opladningsomkostninger" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" alt="evcc iPhone-skærmbillede: oversigt over ladeenergi med solandel, energipris og CO₂-emission" format="WEBP" >}}
 {{< /media-cards >}}
 
 Skærmbilleder i mørkt tema findes også. Se [her](https://github.com/evcc-io/evcc.io/tree/main/static/media-kit/screenshots).

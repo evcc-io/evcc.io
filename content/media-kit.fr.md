@@ -62,16 +62,16 @@ La marque evcc utilise [**Montserrat**](https://github.com/JulietaUla/Montserrat
 ## Captures d’écran
 
 {{< media-cards >}}
-{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" alt="Capture d’écran evcc iPad : part solaire et statistiques globales" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" alt="Capture d’écran evcc iPad : flux d’énergie et recharge en cours" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" alt="Capture d’écran evcc iPad : sessions de charge avec part solaire et énergie par véhicule" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" alt="Capture d’écran evcc iPad : détails d’une session de charge" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" alt="Capture d’écran evcc iPhone : flux d’énergie et recharge en cours" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" alt="Capture d’écran evcc iPhone : boîte de dialogue du plan de charge avec tarifs d’électricité dynamiques" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" alt="Capture d’écran evcc iPhone : règles de charge selon la batterie domestique" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" alt="Capture d’écran evcc iPhone : prévision de la production solaire et du prix du réseau" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" alt="Capture d’écran evcc iPhone : vue annuelle avec les coûts de charge" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" alt="Capture d’écran evcc iPhone : vue d’ensemble de l’énergie chargée avec part solaire, prix de l’énergie et émissions de CO₂" format="WEBP" >}}
 {{< /media-cards >}}
 
 Des captures d’écran en mode sombre sont également disponibles. Voir [ici](https://github.com/evcc-io/evcc.io/tree/main/static/media-kit/screenshots).

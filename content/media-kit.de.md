@@ -62,16 +62,16 @@ Die evcc-Marke verwendet [**Montserrat**](https://github.com/JulietaUla/Montserr
 ## Screenshots
 
 {{< media-cards >}}
-{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" format="WEBP" >}}
-{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/6_large_total_solar_light.webp" alt="evcc iPad Screenshot: Sonnenanteil und Gesamtstatistik" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/7_large_main_energyflow_light.webp" alt="evcc iPad Screenshot: Energiefluss und aktueller Ladevorgang" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/8_large_sessions_light.webp" alt="evcc iPad Screenshot: Ladevorgänge mit Sonnenanteil und Energie pro Fahrzeug" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/9_large_session_detail_light.webp" alt="evcc iPad Screenshot: Details eines Ladevorgangs" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/1_small_main_2_light.webp" alt="evcc iPhone Screenshot: Energiefluss und aktueller Ladevorgang" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/2_small_plan_departure_light.webp" alt="evcc iPhone Screenshot: Dialog Ladeplanung mit dynamischen Strompreisen" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/3_small_battery_light.webp" alt="evcc iPhone Screenshot: Dialog Hausakku-abhängige Laderegeln" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/4_small_forecast_light.webp" alt="evcc iPhone Screenshot: Prognose für Solarproduktion und Netzpreis" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/5_small_year_cost_light.webp" alt="evcc iPhone Screenshot: Jahresübersicht mit Ladekosten" format="WEBP" >}}
+{{< media-card src="/media-kit/screenshots/10_small_savings_light.webp" alt="evcc iPhone Screenshot: Übersicht der Ladeenergie mit Sonnenanteil, Energiepreis und CO₂-Emissionen" format="WEBP" >}}
 {{< /media-cards >}}
 
 Dark-Mode-Screenshots sind ebenfalls verfügbar. Siehe [hier](https://github.com/evcc-io/evcc.io/tree/main/static/media-kit/screenshots).

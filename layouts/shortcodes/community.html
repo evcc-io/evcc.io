@@ -3,10 +3,10 @@
     <div class="community_inner">
       {{ .Inner }}
     </div>
-    <button class="community_page_left">
+    <button type="button" class="community_page_left" aria-label="{{ i18n "community_prev" }}">
       {{ partial "icons/caret-left.html" . }}
     </button>
-    <button class="community_page_right">
+    <button type="button" class="community_page_right" aria-label="{{ i18n "community_next" }}">
       {{ partial "icons/caret-right.html" . }}
     </button>
   </div>
