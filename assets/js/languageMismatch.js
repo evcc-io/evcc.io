@@ -7,17 +7,18 @@
     return;
   }
 
-  // Suggest the first browser language the site supports (switcher options carry hreflang + dialog strings)
+  // Suggest the first browser language the site supports (switcher options carry data-lang + dialog strings;
+  // hreflang is invalid on <option>, so the selector keys off a data attribute)
   const options = document.querySelectorAll(
-    ".header__navigation__lang option[hreflang]",
+    ".header__navigation__lang option[data-lang]",
   );
   let link;
   for (const pref of navigator.languages) {
     const code = pref.toLowerCase().split("-")[0];
-    link = [...options].find((o) => o.getAttribute("hreflang") === code);
+    link = [...options].find((o) => o.getAttribute("data-lang") === code);
     if (link) break;
   }
-  if (!link || link.getAttribute("hreflang") === document.documentElement.lang)
+  if (!link || link.getAttribute("data-lang") === document.documentElement.lang)
     return;
 
   // Create dialog
@@ -42,7 +43,7 @@
       .lang-dialog-container {
         --bg: white;
         --text: #333;
-        --accent: #16a34a;
+        --accent: #15803d; /* WCAG 1.4.3: >=4.5:1 auf weissem Hintergrund */
         --accent-dark: #15803d;
         --accent-light: #f0fdf4;
         --border-width: 2px;
