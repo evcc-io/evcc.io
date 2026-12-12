@@ -1,0 +1,6 @@
+Contact: https://github.com/evcc-io/evcc/security/advisories/new
+Contact: mailto:info@evcc.io
+Policy: https://github.com/evcc-io/evcc/security/policy
+Preferred-Languages: en, de
+Canonical: https://evcc.io/.well-known/security.txt
+Expires: 2027-12-01T00:00:00Z
