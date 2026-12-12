@@ -1,8 +1,11 @@
 (() => {
   // <stdin>
+  var $themeSwitches = document.querySelectorAll("[data-theme]");
   function updateTheme(isDark) {
-    const $html = document.querySelector(":root");
-    $html.classList.toggle("dark", isDark);
+    document.documentElement.classList.toggle("dark", isDark);
+    $themeSwitches.forEach(
+      (el) => el.setAttribute("aria-pressed", el.dataset.theme === "dark" === isDark)
+    );
   }
   var darkModeMatcher = window.matchMedia("(prefers-color-scheme: dark)");
   darkModeMatcher.addEventListener(
@@ -10,18 +13,14 @@
     () => updateTheme(darkModeMatcher.matches)
   );
   updateTheme(darkModeMatcher.matches);
-  document.querySelectorAll("[data-theme]").forEach((el) => {
-    el.addEventListener("click", (e) => {
-      e.preventDefault();
-      updateTheme(el.getAttribute("data-theme") === "dark");
-    });
-  });
+  $themeSwitches.forEach(
+    (el) => el.addEventListener("click", () => updateTheme(el.dataset.theme === "dark"))
+  );
   var $community = document.querySelector(".community_container");
   var $communityInner = document.querySelector(".community_inner");
   var $communityLeft = document.querySelector(".community_page_left");
   var $communityRight = document.querySelector(".community_page_right");
-  var $personLink = document.querySelector("a[href$='#community-person']");
-  var $techLink = document.querySelector("a[href$='#community-tech']");
+  var $communitySwitches = document.querySelectorAll("[data-community]");
   if ($community) {
     const updateButtonVisibility = () => {
       const scrollLeft = $communityInner.scrollLeft;
@@ -44,16 +43,15 @@
     $communityInner.addEventListener("scroll", updateButtonVisibility);
     window.addEventListener("resize", updateButtonVisibility);
     updateButtonVisibility();
-    $personLink.addEventListener("click", () => {
-      $community.classList.remove("community--tech");
-      $personLink.classList.add("community-selected");
-      $techLink.classList.remove("community-selected");
-    });
-    $techLink.addEventListener("click", () => {
-      $community.classList.add("community--tech");
-      $techLink.classList.add("community-selected");
-      $personLink.classList.remove("community-selected");
-    });
-    $personLink.classList.add("community-selected");
+    const updateCommunity = (view) => {
+      $community.classList.toggle("community--tech", view === "tech");
+      $communitySwitches.forEach(
+        (el) => el.setAttribute("aria-pressed", el.dataset.community === view)
+      );
+    };
+    $communitySwitches.forEach(
+      (el) => el.addEventListener("click", () => updateCommunity(el.dataset.community))
+    );
+    updateCommunity("person");
   }
 })();

@@ -5,8 +5,8 @@
   --text-color: #1c2445;
   --text-font-size: 24px;
   --small-text-font-size: 19px;
-  --accent-color: #0ba631;
-  --accent-hover-color: #076f20;
+  --accent-color: var(--evcc-darker-green);
+  --accent-hover-color: var(--evcc-darkest-green);
   --light-background: #f1f1f4;
   --infobox-background: #0fdd42;
   --infobox-color: #1c2445;
@@ -24,10 +24,10 @@
   --evcc-darker-green: #0ba631;
   --evcc-darkest-green: #076f20;
   --evcc-yellow: #faf000;
-  --evcc-dark-yellow: #bbb400;
-  --evcc-gray: #93949e;
+  --evcc-darker-yellow: #ab8700;
+  --evcc-gray: #6b6c76;
 
-  --evcc-accent1: var(--evcc-dark-yellow);
+  --evcc-accent1: var(--evcc-darker-yellow);
   --evcc-accent2: var(--evcc-darker-green);
   --evcc-accent3: var(--evcc-darkest-green);
 }
@@ -51,7 +51,7 @@
   --evcc-accent2: var(--evcc-dark-green);
   --evcc-accent3: var(--evcc-darker-green);
 
-  --button-background: var(-accent-color);
+  --button-background: var(--accent-color);
   --button-background-hover: var(--accent-color);
   --button-color: var(--page-background);
 }
@@ -628,10 +628,6 @@ footer svg {
   color: var(--accent-color);
 }
 
-.community-selected {
-  text-decoration: underline;
-}
-
 .sponsors {
   margin-bottom: 2em;
   max-width: var(--layout-width);
@@ -767,11 +763,20 @@ footer svg {
   margin-bottom: 2rem;
 }
 
-:root.dark [data-theme="dark"] {
-  text-decoration: underline;
+button[data-theme],
+button[data-community] {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: var(--accent-color);
+  cursor: pointer;
 }
 
-:root:not(.dark) [data-theme="light"] {
+button[data-theme]:hover,
+button[data-community]:hover,
+button[aria-pressed="true"] {
   text-decoration: underline;
 }
 
