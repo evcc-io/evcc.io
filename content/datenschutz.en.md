@@ -120,6 +120,15 @@ The service is hosted on servers of [Fly.io Inc.](https://fly.io/), USA; the dat
 
 The legal basis for processing is Art. 6 para. 1 lit. f GDPR (legitimate interest in preventing misuse of the sponsorship service). The data is stored as long as required for misuse detection and deleted afterwards. You can request deletion at any time by emailing info@evcc.io.
 
+### Address Search and Map for the Site Location (third-party services)
+
+In evcc you can optionally set the location of your site. It is stored only in your local evcc instance and is not transmitted to us. Two aids for entering it load data from third-party services, directly from your browser:
+
+- Address search: the text you type and the language of the user interface are sent to the geocoding service [Photon](https://photon.komoot.io), operated by komoot GmbH, Germany. Coordinates you enter directly are not sent.
+- Map: the map section is loaded from the tile servers of the [OpenStreetMap Foundation](https://osmfoundation.org/), United Kingdom. The requested map section reveals the approximate location.
+
+As with any request on the internet, both services receive your IP address. No request is made until you type an address or open the map. We do not receive any of this data. The respective provider is responsible for the processing, see the [komoot privacy policy](https://www.komoot.com/privacy) and the [OpenStreetMap Foundation privacy policy](https://osmfoundation.org/wiki/Privacy_Policy).
+
 ## 3. Payment Processing for evcc Sponsorship (creem.io)
 
 When you purchase an evcc sponsorship, payment processing is handled by our payment service provider creem.io, a service of Armitage Labs OÜ, Telliskivi Street 57b/1, Tallinn 10412, Estonia.
