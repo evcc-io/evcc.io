@@ -120,6 +120,17 @@ Der Dienst wird auf Servern der [Fly.io Inc.](https://fly.io/), USA, betrieben; 
 
 Die Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Verhinderung von Missbrauch des Sponsoring-Dienstes). Die Daten werden gespeichert, solange sie für die Missbrauchserkennung erforderlich sind, und anschließend gelöscht. Du kannst die Löschung jederzeit per E-Mail an info@evcc.io anfordern.
 
+### Standort und Koordinaten (Dienste Dritter)
+
+In evcc kannst du optional die Position deines Standorts hinterlegen. Sie wird ausschließlich in deiner lokalen evcc-Instanz gespeichert und nicht an uns übermittelt. Zwei Eingabehilfen laden Daten von Diensten Dritter, direkt aus deinem Browser:
+
+- Adresssuche: Der eingegebene Text und die Sprache der Benutzeroberfläche werden an den Geocoding-Dienst [Photon](https://photon.komoot.io) übermittelt, betrieben von der komoot GmbH, Deutschland. Direkt eingegebene Koordinaten werden nicht übermittelt.
+- Karte: Der Kartenausschnitt wird von den Kachel-Servern der [OpenStreetMap Foundation](https://osmfoundation.org/), Vereinigtes Königreich, geladen. Aus dem angefragten Kartenausschnitt ergibt sich die ungefähre Position.
+
+Wie bei jeder Anfrage im Internet erhalten beide Dienste deine IP-Adresse. Es erfolgt keine Anfrage, bevor du eine Adresse eingibst oder die Karte öffnest. Wir erhalten keine dieser Daten. Für die Verarbeitung ist der jeweilige Anbieter verantwortlich, siehe die [Datenschutzerklärung von komoot](https://www.komoot.com/privacy) und die [Datenschutzerklärung der OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy).
+
+Solange keine Position hinterlegt ist, schlägt evcc ungefähre Koordinaten vor, wenn du einen Tarif oder eine Prognose einrichtest, die sie benötigen. Dafür sendet deine lokale evcc-Instanz eine Anfrage an den Dienst [ip-api.com](https://ip-api.com/), der aus deiner öffentlichen IP-Adresse eine ungefähre Position ableitet. Die Anfrage erfolgt unverschlüsselt. Nach Angaben des Anbieters wird die IP-Adresse bis zu eine Minute im Arbeitsspeicher gehalten und darüber hinaus nicht gespeichert, siehe die [rechtlichen Hinweise von ip-api.com](https://ip-api.com/docs/legal). Wir erhalten keine dieser Daten.
+
 ## 3. Zahlungsabwicklung für evcc-Sponsoring (creem.io)
 
 Wenn du ein evcc-Sponsoring erwirbst, erfolgt die Zahlungsabwicklung über unseren Zahlungsdienstleister creem.io, ein Dienst der Armitage Labs OÜ, Telliskivi Street 57b/1, Tallinn 10412, Estland.

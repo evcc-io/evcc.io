@@ -120,6 +120,17 @@ The service is hosted on servers of [Fly.io Inc.](https://fly.io/), USA; the dat
 
 The legal basis for processing is Art. 6 para. 1 lit. f GDPR (legitimate interest in preventing misuse of the sponsorship service). The data is stored as long as required for misuse detection and deleted afterwards. You can request deletion at any time by emailing info@evcc.io.
 
+### Site Location and Coordinates (third-party services)
+
+In evcc you can optionally set the location of your site. It is stored only in your local evcc instance and is not transmitted to us. Two aids for entering it load data from third-party services, directly from your browser:
+
+- Address search: the text you type and the language of the user interface are sent to the geocoding service [Photon](https://photon.komoot.io), operated by komoot GmbH, Germany. Coordinates you enter directly are not sent.
+- Map: the map section is loaded from the tile servers of the [OpenStreetMap Foundation](https://osmfoundation.org/), United Kingdom. The requested map section reveals the approximate location.
+
+As with any request on the internet, both services receive your IP address. No request is made until you type an address or open the map. We do not receive any of this data. The respective provider is responsible for the processing, see the [komoot privacy policy](https://www.komoot.com/privacy) and the [OpenStreetMap Foundation privacy policy](https://osmfoundation.org/wiki/Privacy_Policy).
+
+As long as no location is set, evcc suggests approximate coordinates when you set up a tariff or forecast that needs them. For this, your local evcc instance sends a request to the service [ip-api.com](https://ip-api.com/), which derives an approximate position from your public IP address. The request is not encrypted. According to the provider, the IP address is kept in memory for up to one minute and not stored beyond that, see the [ip-api.com legal notice](https://ip-api.com/docs/legal). We do not receive any of this data.
+
 ## 3. Payment Processing for evcc Sponsorship (creem.io)
 
 When you purchase an evcc sponsorship, payment processing is handled by our payment service provider creem.io, a service of Armitage Labs OÜ, Telliskivi Street 57b/1, Tallinn 10412, Estonia.
